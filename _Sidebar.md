@@ -3,6 +3,7 @@
 
 #### Development
 * [Status](Status)
+* [How to use it](How-to-use-it)
 
 #### About
 
