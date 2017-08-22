@@ -1,5 +1,9 @@
 * [Home](Home)
 * [Disclaimer](Disclaimer)
+
+#### Development
+* [Status](Status)
+
 #### About
 
 * [Projects](Projects)
