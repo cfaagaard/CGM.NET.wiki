@@ -6,5 +6,5 @@
 * [Status](Status)
 * [How to use it](How-to-use-it)
 * [Projects](Projects)
-* [Know issues](Know-issues)
+* [Known issues](Known-issues)
 * [Future projects](Future-projects)
