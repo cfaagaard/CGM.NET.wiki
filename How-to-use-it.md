@@ -12,11 +12,11 @@ But I plan to make use of those services in the near future.
 
 Some screenshots:
 You can start and stop the CNL/uploader at the top, where you also can see the latest status.
-![Mainscreen](Docs/MainScreen.png)
+![Mainscreen](https://github.com/cfaagaard/CGM.NET/raw/master/Docs/MainScreen.png)
 
 If you click on the status-icon to the left (or expand the hamburger menu) then you have the status screen (Showing test-data right now :-) ):
 
-![´StatusScreen](Docs/StatusScreen.png)
+![´StatusScreen](https://github.com/cfaagaard/CGM.NET/raw/master/Docs/StatusScreen.png)
 
 At the bottom you have the settings-screen. I have "blued" out my settings. 
-![Settingscreen](Docs/SettingScreen.png)
+![Settingscreen](https://github.com/cfaagaard/CGM.NET/raw/master/Docs/SettingScreen.png)
