@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Disclaimer](Disclaimer)
+* [Thanks to](thanks-to)
 
 #### Development
 * [Status](Status)
