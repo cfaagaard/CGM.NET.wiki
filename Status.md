@@ -2,8 +2,8 @@
 Been running 24/7 on Raspberry PI 3 with Windows Iot (v.10.0.15063.540) since 13-08-2017.
 <table >
 <tr>
-<td><img src="Docs/pie.png" width="50"></td>
-<td><img src="Docs/PieCNL.jpg" width="200"></td>
+<td><img src="https://github.com/cfaagaard/CGM.NET/raw/master/Docs/pie.png" width="50"></td>
+<td><img src="https://github.com/cfaagaard/CGM.NET/raw/master/Docs/PieCNL.jpg" width="200"></td>
 </tr>
 </table>
 
@@ -12,8 +12,8 @@ Testing application on a old Microsoft Lumia 950 mobile phone. (17-08-2017). Loo
 
 <table >
 <tr>
-<td><img src="Docs/lumia.png" width="100"></td>
-<td><img src="Docs/IMG_20170817_162023.png" width="200"></td>
+<td><img src="https://github.com/cfaagaard/CGM.NET/raw/master/Docs/lumia.png" width="100"></td>
+<td><img src="https://github.com/cfaagaard/CGM.NET/raw/master/Docs/IMG_20170817_162023.png" width="200"></td>
 </tr>
 </table>
 
