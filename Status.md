@@ -21,6 +21,3 @@ Testing application on a old Microsoft Lumia 950 mobile phone. (17-08-2017). Loo
 Testing sending pump-events (history) as JSON to a [Microsoft Flow](http://flow.microsoft.com) in order to send notifications and create tasks in a [wunderlist](http://www.wunderlist.com) todo-list (when to change sensor/cannula).
 
 
-#### known issues:
-
-Getting some errors when reading history, but not always.....
