@@ -1,3 +1,4 @@
+* Maybe move to .NET Standard 2.0 (waiting for UWP support, should come in October 2017). 
 * Pump-dialer - to be used for figuring out the radio communication between the pump and CNL.
 * Android Xamarin (uploader using CGM.Communication logic that runs on a Android phone. Great for mobile, but limited power (under a day) and the size is "not optimal" as my kid points out... :-) )
 * .NET Core (just a proof-of-concept that it can run on Linux. Why? Because you can :-)... maybe.... )
