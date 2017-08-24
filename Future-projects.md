@@ -7,5 +7,6 @@ Tested this scenario with:
    - Windows 10 Mobil - one day takes about 40% of the battery.
 
 * Upgrade to .NET standard 2.0. (waiting on the UWP version to support .NET standard 2.0. Comes later this year.)
+* Unity??? Could this be used for making cross-platform, even web.....???
 
 
