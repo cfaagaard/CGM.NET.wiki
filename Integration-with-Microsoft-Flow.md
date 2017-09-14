@@ -42,4 +42,11 @@ In order to do this:
 9. Under "Compose" click the plus-sign and add an action. In this case "Wunderlist - Create Task" and fill out the form: 
 ![](https://github.com/cfaagaard/CGM.NET/blob/master/Docs/2017-09-14%2016_25_57-Microsoft%20Edge.png)
 
+10. Save the workflow.
+
+11. After you saved your workflow the "Request" should now have an "http post url". Copy this.
+
+12. In the settings page in the application you should past in the url:
+![](https://github.com/cfaagaard/CGM.NET/blob/master/Docs/2017-09-14%2016_30_38-CGM.NET.png)
+
 Now you will get a wunderlist with task telling you when you need to change the sensor.
