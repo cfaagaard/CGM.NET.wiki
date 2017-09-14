@@ -8,4 +8,4 @@ You can install the application on
 
 You can install the application either via Visual studio 2017 or just download the application.
 
-Use the menu on right-hand side for navigation.
+Use the menu on the right-hand side for navigation.
