@@ -19,6 +19,7 @@ In order to use the application on a Raspberry PI 3 you need to:
 8. Start the sync-process on the main page, top left ("Sync status (on/off)"). 
 
 Other links:
+
 [MiniMed 630G System](https://www.medtronicdiabetes.com/customer-support/minimed-630g-system-support)
 
 [MiniMed 670G System](https://www.medtronicdiabetes.com/customer-support/minimed-670g-system-support)
