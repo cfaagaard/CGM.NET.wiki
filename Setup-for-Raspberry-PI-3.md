@@ -1,6 +1,6 @@
 In order to use the application on a Raspberry PI 3 you need to:
 
-1. Install Windows Iot on the Raspberry PI ([See instruction here](https://developer.microsoft.com/en-us/windows/iot/getstarted)) and get on your network.
+1. Install Windows Iot on the Raspberry PI ([See instruction here](https://developer.microsoft.com/en-us/windows/iot/getstarted)) and get it on your network.
 
 2. Install Visual studio 2017 on a Windows 10 PC ([See instruction here](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio))
 
