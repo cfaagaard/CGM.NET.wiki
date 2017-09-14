@@ -12,7 +12,7 @@ In order to use the application on a Raspberry PI 3 you need to:
 
 6. Use the "Windows Iot remote client" to connect to your Raspberry Pi ([Get it here](https://www.microsoft.com/en-us/store/p/windows-iot-remote-client/9nblggh5mnxz))
 
-7. Enter your Nightscout url and secret api key in the settings
+7. In the application go to the settings page (in the menu, bottom left). In the Upload section, enter your Nightscout url and secret api key in the settings
 
 8. Insert the CNL (Contour Next Link) in the USB in the Raspberry Pi. The CNL should be paired with the pump beforehand. [See instruction here](https://www.medtronicdiabetes.com/customer-support/minimed-670g-system-support/connecting-meter)
 
