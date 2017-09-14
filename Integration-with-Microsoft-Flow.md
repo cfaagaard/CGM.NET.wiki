@@ -1,6 +1,6 @@
 It is possible to send data to [Microsoft Flow](https://emea.flow.microsoft.com).
 
-In the betta-test I am sending treatment data when ever there is a sensor change.
+In the beta-test I am sending treatment data when ever there is a sensor change.
 This starts a workflow that create a task in [Wunderlist](https://www.wunderlist.com).
 
 See below
