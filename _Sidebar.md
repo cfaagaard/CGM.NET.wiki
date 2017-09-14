@@ -3,6 +3,9 @@
 * [Thanks to](thanks-to)
 
 #### Setup
+##### Setup with download 
+
+##### Setup with visual Studio 2017
 * [Setup for raspberry pi](Setup-for-Raspberry-PI-3)
 * [Setup for windows phone](Setup-for-windows-phone)
 #### Development
