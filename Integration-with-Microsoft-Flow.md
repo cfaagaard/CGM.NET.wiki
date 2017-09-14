@@ -40,6 +40,6 @@ In order to do this:
 8. In the "Compose" in the field "Inputs" add dynamic content and enter the following formula: `addDays(utcnow('yyyy-MM-dd'),6, 'yyyy-MM-dd 11:00:00')` (it adds 6 days from today)
 
 9. Under "Compose" click the plus-sign and add an action. In this case "Wunderlist - Create Task" and fill out the form: 
-![](https://github.com/cfaagaard/CGM.NET/blob/master/Docs/IMG_20170817_162023.png)
+![](https://github.com/cfaagaard/CGM.NET/blob/master/Docs/2017-09-14%2016_25_57-Microsoft%20Edge.png)
 
 Now you will get a wunderlist with task telling you when you need to change the sensor.
