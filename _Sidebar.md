@@ -4,6 +4,7 @@
 
 # Setup
 #### Setup with download 
+* [Setup for Windows 10](Setup-for-Windows-10)
 
 #### Setup with visual Studio 2017
 * [Setup for raspberry pi](Setup-for-Raspberry-PI-3)
