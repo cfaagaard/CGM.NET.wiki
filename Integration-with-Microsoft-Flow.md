@@ -11,6 +11,7 @@ See below
 In order to do this:
 1. Create a new workflow with "Request"
 2. Paste the following JSON in the request.
+
 `{`
   `"type": "object",`
   `"properties": {`
@@ -25,3 +26,20 @@ In order to do this:
     `}`
   `}`
 `}`
+
+3. Add a "Switch" to the workflow.
+
+4. In "On" select "type" in "Dynamic Content"
+
+5. Add a "Matching" (the plus sign under the "Switch")
+
+6. Enter "GLUCOSE_SENSOR_CHANGE" in "Equals"
+
+7. Add an "Action" -> "Compose"
+
+8. In the "Compose" in the field "Inputs" add dynamic content and enter the following formula: `addDays(utcnow('yyyy-MM-dd'),6, 'yyyy-MM-dd 11:00:00')` (it adds 6 days from today)
+
+9. Under "Compose" click the plus-sign and add an action. In this case "Wunderlist - Create Task" and fill out the form: 
+![](https://github.com/cfaagaard/CGM.NET/blob/master/Docs/IMG_20170817_162023.png)
+
+Now you will get a wunderlist with task telling you when you need to change the sensor.
