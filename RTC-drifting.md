@@ -27,11 +27,11 @@ The difference between A and B in seconds:
 
 "The drifting issue" in seconds:
 * Local-PumpTime: 161
-* Local-pumpRtc : -259
+* Local-pumpRtc : -259 (3,9 seconds per day)
 
 
 Got a third logfile from 01-06-2017 and compared it to 17-09-2017 (108 days). "The drifting issue" in seconds:
 * Local-PumpTime: 4  (hhmmmm???)
-* Local-pumpRtc : -423
+* Local-pumpRtc : -423 (3,9 seconds per day)
 
 Conclusion: it seems there is about 4 seconds drifting per day for the RTC (it is a very iissshhh conclusion)
