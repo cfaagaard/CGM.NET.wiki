@@ -21,9 +21,9 @@ Second log-file (B) I got:
 * PumpOffset: 0x87,0x27,0xb9,0x9c
 
 The difference between A and B in seconds:
-* Localtime: 5.725.050
-* Pumptime : 5.724.889
-* PumpRtc  : 5.725.309
+* Localtime (A-B): 5.725.050
+* Pumptime (A-B) :  5.724.889
+* PumpRtc (A-B)  :  5.725.309
 
 "The drifting issue" in seconds:
 * Local-PumpTime: 161
