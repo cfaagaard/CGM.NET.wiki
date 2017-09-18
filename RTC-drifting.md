@@ -1,10 +1,11 @@
-I tried a different route for the testing of RTC-drift. Just get a sense of the drifting-"issue".
+I tried a different route for the testing of RTC-drift. Just to get a sense of the drifting-"issue" for the RTC on the pump.
 
-Instead of a network atomic clock I just used the localtime on raspberry pi with windows iot core.
+Instead of a network atomic clock I just used the localtime on the raspberry pi (with windows iot core).
 Windows iot core should sync the time on boot with NTP service. So it should be fairly accurate.
 Again I am not looking into milliseconds testing here. Just getting a feeling....
 
 So I used my logfiles for the test.
+
 I got two logfiles; 13-07-2017 and 17-09-2017 (66 days). Got the bytes for the pumptime-reading and the timestamp in the logfile (local time for reading).
 So the first log-file (A) I got the following:
 * Localtime: {13/07/2017 00.05.58}
