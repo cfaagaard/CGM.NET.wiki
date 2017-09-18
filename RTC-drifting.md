@@ -7,33 +7,30 @@ Again I am not looking into milliseconds testing here. Just getting a feeling...
 So I used my logfiles for the test.
 I got two logfiles; 13-07-2017 and 17-09-2017. Got the bytes for the pumptime-reading and the timestamp in the logfile (local time for reading).
 So the first log-file (A) I got the following:
-Localtime: {13/07/2017 00.05.58}
-Pumptime : {13/07/2017 00.10.14}
-PumpRtc	  : 0xbb, 0x4d, 0x40, 0x84
-PumpOffset: 0x2b, 0x29, 0xb9, 0x9c
+* Localtime: {13/07/2017 00.05.58}
+* Pumptime : {13/07/2017 00.10.14}
+* PumpRtc	  : 0xbb, 0x4d, 0x40, 0x84
+* PumpOffset: 0x2b, 0x29, 0xb9, 0x9c
 
 
 Second log-file (B) I got:
-Localtime: {17/09/2017 06.23.28}
-Pumptime : {17/09/2017 06.25.03}
-PumpRtc	  : 0x38,0xaa,0x97,0x84
-PumpOffset: 0x87,0x27,0xb9,0x9c
-
+* Localtime: {17/09/2017 06.23.28}
+* Pumptime : {17/09/2017 06.25.03}
+* PumpRtc	  : 0x38,0xaa,0x97,0x84
+* PumpOffset: 0x87,0x27,0xb9,0x9c
 
 The difference between A and B in seconds:
-
-Localtime: 5.725.050
-Pumptime : 5.724.889
-PumpRtc  : 5.725.309
+* Localtime: 5.725.050
+* Pumptime : 5.724.889
+* PumpRtc  : 5.725.309
 
 "The drifting issue" in seconds:
-Local-PumpTime: 161
-Local-pumpRtc : -259
+* Local-PumpTime: 161
+* Local-pumpRtc : -259
 
 
-Got a third logfile from 01-06-2017 and compared it to 17-09-2017.
-"The drifting issue" in seconds:
-Local-PumpTime: 4  (hhmmmm???)
-Local-pumpRtc : -423
+Got a third logfile from 01-06-2017 and compared it to 17-09-2017. "The drifting issue" in seconds:
+* Local-PumpTime: 4  (hhmmmm???)
+* Local-pumpRtc : -423
 
 Conclusion: it seems there is about 4 seconds drifting per day for the RTC (it is a very iissshhh conclusion)
