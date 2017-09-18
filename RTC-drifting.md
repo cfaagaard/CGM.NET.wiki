@@ -5,7 +5,7 @@ Windows iot core should sync the time on boot with NTP service. So it should be 
 Again I am not looking into milliseconds testing here. Just getting a feeling....
 
 So I used my logfiles for the test.
-I got two logfiles; 13-07-2017 and 17-09-2017. Got the bytes for the pumptime-reading and the timestamp in the logfile (local time for reading).
+I got two logfiles; 13-07-2017 and 17-09-2017 (66 days). Got the bytes for the pumptime-reading and the timestamp in the logfile (local time for reading).
 So the first log-file (A) I got the following:
 * Localtime: {13/07/2017 00.05.58}
 * Pumptime : {13/07/2017 00.10.14}
@@ -29,7 +29,7 @@ The difference between A and B in seconds:
 * Local-pumpRtc : -259
 
 
-Got a third logfile from 01-06-2017 and compared it to 17-09-2017. "The drifting issue" in seconds:
+Got a third logfile from 01-06-2017 and compared it to 17-09-2017 (108 days). "The drifting issue" in seconds:
 * Local-PumpTime: 4  (hhmmmm???)
 * Local-pumpRtc : -423
 
