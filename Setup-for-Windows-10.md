@@ -8,7 +8,7 @@
 
 5. In the application go to the settings page (in the menu, bottom left). In the Upload section, enter your Nightscout url and secret api key in the settings
 
-6. Insert the CNL (Contour Next Link) in the USB in the Raspberry Pi. The CNL should be paired with the pump beforehand. [See instruction here](https://www.medtronicdiabetes.com/customer-support/minimed-670g-system-support/connecting-meter)
+6. Insert the CNL (Contour Next Link) in the USB. The CNL should be paired with the pump beforehand. [See instruction here](https://www.medtronicdiabetes.com/customer-support/minimed-670g-system-support/connecting-meter)
 
 7. Start the sync-process on the main page, top left ("Sync status (on/off)"). 
 
