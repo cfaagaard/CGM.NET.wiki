@@ -8,8 +8,7 @@ Been running 24/7 on Raspberry PI 3 with Windows Iot (version 10.0.16299.0) sinc
 </table>
 
 
-Testing application on a old Microsoft Lumia 950 mobile phone. (17-08-2017). Looks good so fare.
-
+Testing application on a old Microsoft Lumia 950 mobile phone (version 10.0.16299.0). (17-08-2017). 
 <table >
 <tr>
 <td><img src="https://github.com/cfaagaard/CGM.NET/raw/master/Docs/lumia.png" width="100"></td>
