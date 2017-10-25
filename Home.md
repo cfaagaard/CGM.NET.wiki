@@ -7,5 +7,5 @@ You can install the application on
 * Windows Phone 10.
 
 You can install the application either via Visual studio 2017 or just download the application.
-
+Visual Studio 15.4.1 and "Windows 10 Fall Creators Update" is needed.
 Use the menu on the right-hand side for navigation.
