@@ -3,7 +3,7 @@ Beta version of Nightscout-uploader for the 600-series pump.
 # Getting started
 You can install the application on 
 * Windows 10 (version 10.0.16299.0)
-* Raspberry Pi 3 (with Windows Iot)
+* Raspberry Pi 3 (with Windows Iot version 10.0.16299.0)
 * Windows Phone 10 (version 10.0.16299.0).
 
 You can install the application either via Visual studio 2017 or just download the application.
