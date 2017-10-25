@@ -1,3 +1,3 @@
-Maybe the RTC used in the history is wrong. Testing this.
+Not an issue with the code, but on windows iot (version 10.0.16299.0) the "windows iot remote client" is not working on Raspberry pi. 
 
-Testing for getting history over 5 days.
+See known issues in the release note: [Release notes](https://docs.microsoft.com/en-us/windows/iot-core/release-notes/commercial/fallcreatorsupdate)
