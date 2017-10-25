@@ -1,5 +1,5 @@
 #### Hardware-tests
-Been running 24/7 on Raspberry PI 3 with Windows Iot (v.10.0.15063.540) since 13-08-2017.
+Been running 24/7 on Raspberry PI 3 with Windows Iot (version 10.0.16299.0) since 13-08-2017.
 <table >
 <tr>
 <td><img src="https://github.com/cfaagaard/CGM.NET/raw/master/Docs/pie.png" width="50"></td>
