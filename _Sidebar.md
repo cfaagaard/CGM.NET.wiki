@@ -7,6 +7,3 @@
 
 # Development
 * [Status](Status)
-* [Projects](Projects)
-* [Known issues](Known-issues)
-* [Future projects](Future-projects)
