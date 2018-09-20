@@ -6,6 +6,6 @@ You can install the application on
 * Raspberry Pi 3 with Windows Iot 
 * Support for other platforms are under development.
 
-You can install the application either via Visual studio 2017 or just download the application.
+You can install the application via Visual studio 2017.
 
 Use the menu on the right-hand side for navigation.
