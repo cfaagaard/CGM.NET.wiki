@@ -6,17 +6,20 @@ In order to use the application on a Raspberry PI 3 you need to:
 
 3. Download project as Zip-file and unpack it.
 
-4. Open project in visual studio and deploy project from visual studio to your raspberry Pi. [See instruction here](https://developer.microsoft.com/en-us/windows/iot/docs/appdeployment)
+4. Open project in visual studio 
 
-5. Restart the Raspberry Pi.
+5. In the beta-version you need to put in your nightscout-url / api-secret key in the code (CGM.Console.UWP project)
+- configuration-options is coming
 
-6. Use the "Windows Iot remote client" to connect to your Raspberry Pi ([Get it here](https://www.microsoft.com/en-us/store/p/windows-iot-remote-client/9nblggh5mnxz))
+6. deploy project from visual studio to your raspberry Pi. [See instruction here](https://developer.microsoft.com/en-us/windows/iot/docs/appdeployment)
 
-7. In the application go to the settings page (in the menu, bottom left). In the Upload section, enter your Nightscout url and secret api key in the settings
+7. Restart the Raspberry Pi.
 
 8. Insert the CNL (Contour Next Link) in the USB in the Raspberry Pi. The CNL should be paired with the pump beforehand. [See instruction here](https://www.medtronicdiabetes.com/customer-support/minimed-670g-system-support/connecting-meter)
 
-8. Start the sync-process on the main page, top left ("Sync status (on/off)"). 
+9. The upload process starts when you insert the CNL. And is repeated every 5 minutes.
+- you can see logs via the localstate-directory for the application. Path is something like this: User Folders \ LocalAppData \ a6892ffb-3119-4acd-b263-574bf1f41c0a_1.0.0.0_arm__6atmpcvjzh8r2 \ LocalState 
+
 
 Other links:
 
